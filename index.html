@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Top Empfehlungen</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f5f6fa;
+}
+
+header {
+    background: linear-gradient(90deg, #ff9900, #ff6600);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    position: relative;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: red;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 5px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.title {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.rating {
+    color: gold;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #b12704;
+}
+
+.button {
+    display: block;
+    margin-top: 10px;
+    padding: 12px;
+    background: #ff9900;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #e68a00;
+}
+</style>
+</head>
+
+<body>
+
+<header>🔥 Meine besten Amazon Deals</header>
+
+<div class="container">
+
+    <div class="card">
+        <div class="badge">TOP 🔥</div>
+        <img src="https://via.placeholder.com/300">
+        <div class="title">Bluetooth Kopfhörer</div>
+        <div class="rating">★★★★★ (4.8)</div>
+        <div class="price">29,99€</div>
+        <a href="https://amazon.de/DEIN-LINK" target="_blank" class="button">
+            Jetzt kaufen
+        </a>
+    </div>
+
+    <div class="card">
+        <img src="https://via.placeholder.com/300">
+        <div class="title">LED Strip Lichter</div>
+        <div class="rating">★★★★☆ (4.5)</div>
+        <div class="price">19,99€</div>
+        <a href="https://amazon.de/DEIN-LINK" target="_blank" class="button">
+            Jetzt kaufen
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
